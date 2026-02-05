@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour hassounds="0" appversion="7.1.11" start="node22" apprev="21010">
+  <panorama id="node22">
+    <input leveltilesize="510" width="896" levelbias="0.400" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" height="896" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1">
+      <level preload="0" height="896" predecode="0" width="896"/>
+      <level preload="1" height="448" predecode="1" width="448"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-58.6322">
+      <start tilt="7.65134" projection="4" fov="109.984" pan="8.11637"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max scaletofit="1" tilt="90" fov="140" pan="360" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata datetime="05/02/2026 15:31" comment="" heading="-58.6322" info="" description="Tour 360º" source="" title="Brilho e Luz (Projetos e iluminação)" author="Gus Take | Videomaker" nodeid="node22" copyright="" tags="BrilhoeLuz" longitude="-59.99328765" latitude="-3.05344156" customnodeid=""/>
+    <hotspots height="20" width="180" smoothmovement="0" wordwrap="1">
+      <label background="1" width="180" wordwrap="1" border="1" textcolor="0x000000" height="20" backgroundcolor="0xffffff" textalpha="1" backgroundalpha="1" borderradius="1" bordercolor="0x000000" borderalpha="1" enabled="0"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot skinid="ht_node" url="{node23}" description="" distance="21.792" tilt="1.62" title="Brilho e Luz (Projetos e iluminação)" target="-8.3/9.2/128.4" id="Point01" pan="-342.43"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" delay="none" blendtime="1" zoomafteroutfov="40" blendcolor="0x000000" zoomspeed="2" zoomoutpause="1" zoomin="0" zoomfov="40" zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="140"/>
+    <animation clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
+    <control dblclickfullscreen="0" invertwheel="0" contextprojections="0" sensitivity="8" lockedwheel="0" lockedmouse="0" contextvr="1" lockedkeyboardzoom="0" hideabout="0" speedwheel="1" rubberband="0" zoomcentercursor="1" lockedkeyboard="0" invertcontrol="1" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node23">
+    <input leveltilesize="510" width="896" levelbias="0.400" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" height="896" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1">
+      <level preload="0" height="896" predecode="0" width="896"/>
+      <level preload="1" height="448" predecode="1" width="448"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="4.98942" projection="4" fov="85.72" pan="2.02409"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max scaletofit="1" tilt="90" fov="140" pan="360" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata datetime="05/02/2026 15:36" comment="" heading="0" info="" description="Tour 360º" source="" title="Brilho e Luz (Projetos e iluminação)" author="Gus Take | Videomaker" nodeid="node23" copyright="" tags="BrilhoeLuz" longitude="-59.99348345" latitude="-3.05342817" customnodeid=""/>
+    <hotspots height="20" width="180" smoothmovement="0" wordwrap="1">
+      <label background="1" width="180" wordwrap="1" border="1" textcolor="0x000000" height="20" backgroundcolor="0xffffff" textalpha="1" backgroundalpha="1" borderradius="1" bordercolor="0x000000" borderalpha="1" enabled="0"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot skinid="ht_node" url="{node22}" description="" distance="21.792" tilt="-1.48" title="Brilho e Luz (Projetos e iluminação)" target="14.8/0.4/119.5" id="Point01" pan="-114.45"/>
+      <hotspot skinid="ht_node" url="{node17}" description="" distance="11.0836" tilt="3.45" title="Brilho e Luz (Projetos e iluminação)" target="-85.6/2.4/118.7" id="Point02" pan="-8.68"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" delay="none" blendtime="1" zoomafteroutfov="40" blendcolor="0x000000" zoomspeed="2" zoomoutpause="1" zoomin="0" zoomfov="40" zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="140"/>
+    <animation clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
+    <control dblclickfullscreen="0" invertwheel="0" contextprojections="0" sensitivity="8" lockedwheel="0" lockedmouse="0" contextvr="1" lockedkeyboardzoom="0" hideabout="0" speedwheel="1" rubberband="0" zoomcentercursor="1" lockedkeyboard="0" invertcontrol="1" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node17">
+    <input leveltilesize="510" width="896" levelbias="0.400" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" height="896" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1">
+      <level preload="0" height="896" predecode="0" width="896"/>
+      <level preload="1" height="448" predecode="1" width="448"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-77.171">
+      <start tilt="2.4" projection="4" fov="85.5" pan="-85.6"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max scaletofit="1" tilt="90" fov="140" pan="360" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata datetime="05/02/2026 15:41" comment="" heading="-77.171" info="" description="Tour 360º" source="" title="Brilho e Luz (Projetos e iluminação)" author="Gus Take | Videomaker" nodeid="node17" copyright="" tags="BrilhoeLuz" longitude="-59.99347272" latitude="-3.05332907" customnodeid=""/>
+    <hotspots height="20" width="180" smoothmovement="0" wordwrap="1">
+      <label background="1" width="180" wordwrap="1" border="1" textcolor="0x000000" height="20" backgroundcolor="0xffffff" textalpha="1" backgroundalpha="1" borderradius="1" bordercolor="0x000000" borderalpha="1" enabled="0"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot skinid="ht_node" url="{node18}" description="" distance="8.17798" tilt="-2.38" title="Brilho e Luz (Projetos e iluminação)" target="19.5/0.1/120.5" id="Point01" pan="-2.04"/>
+      <hotspot skinid="ht_node" url="{node23}" description="" distance="11.0836" tilt="-5.82" title="Brilho e Luz (Projetos e iluminação)" target="-144.7/-0.8/117.7" id="Point02" pan="-284.71"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" delay="none" blendtime="1" zoomafteroutfov="40" blendcolor="0x000000" zoomspeed="2" zoomoutpause="1" zoomin="0" zoomfov="40" zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="140"/>
+    <animation clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
+    <control dblclickfullscreen="0" invertwheel="0" contextprojections="0" sensitivity="8" lockedwheel="0" lockedmouse="0" contextvr="1" lockedkeyboardzoom="0" hideabout="0" speedwheel="1" rubberband="0" zoomcentercursor="1" lockedkeyboard="0" invertcontrol="1" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node18">
+    <input leveltilesize="510" width="896" levelbias="0.400" leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg" height="896" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1">
+      <level preload="0" height="896" predecode="0" width="896"/>
+      <level preload="1" height="448" predecode="1" width="448"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-439.538">
+      <start tilt="0.0989307" projection="4" fov="111.422" pan="19.5048"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max scaletofit="1" tilt="90" fov="140" pan="360" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata datetime="05/02/2026 15:49" comment="" heading="-439.538" info="" description="Tour 360º" source="" title="Brilho e Luz (Projetos e iluminação)" author="Gus Take | Videomaker" nodeid="node18" copyright="" tags="BrilhoeLuz" longitude="-59.99354514" latitude="-3.05331568" customnodeid=""/>
+    <hotspots height="20" width="180" smoothmovement="0" wordwrap="1">
+      <label background="1" width="180" wordwrap="1" border="1" textcolor="0x000000" height="20" backgroundcolor="0xffffff" textalpha="1" backgroundalpha="1" borderradius="1" bordercolor="0x000000" borderalpha="1" enabled="0"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot skinid="ht_node" url="{node19}" description="" distance="10.9226" tilt="-0.78" title="Brilho e Luz (Projetos e iluminação)" target="7.5/-0.2/117.4" id="Point01" pan="-339.82"/>
+      <hotspot skinid="ht_node" url="{node20}" description="" distance="7.63368" tilt="11.49" title="Brilho e Luz (Projetos e iluminação)" target="-35.2/0.9/117.4" id="Point02" pan="-276.17"/>
+      <hotspot skinid="ht_node" url="{node17}" description="" distance="8.17798" tilt="-2.41" title="Brilho e Luz (Projetos e iluminação)" target="-173.3/2.1/117.4" id="Point03" pan="-185.94"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" delay="none" blendtime="1" zoomafteroutfov="40" blendcolor="0x000000" zoomspeed="2" zoomoutpause="1" zoomin="0" zoomfov="40" zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="140"/>
+    <animation clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
+    <control dblclickfullscreen="0" invertwheel="0" contextprojections="0" sensitivity="8" lockedwheel="0" lockedmouse="0" contextvr="1" lockedkeyboardzoom="0" hideabout="0" speedwheel="1" rubberband="0" zoomcentercursor="1" lockedkeyboard="0" invertcontrol="1" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node19">
+    <input leveltilesize="510" width="896" levelbias="0.400" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" height="896" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1">
+      <level preload="0" height="896" predecode="0" width="896"/>
+      <level preload="1" height="448" predecode="1" width="448"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-84.4268">
+      <start tilt="0" projection="4" fov="100" pan="0"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max scaletofit="1" tilt="90" fov="140" pan="360" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata datetime="05/02/2026 15:55" comment="" heading="-84.4268" info="" description="Tour 360º" source="" title="Brilho e Luz (Projetos e iluminação)" author="Gus Take | Videomaker" nodeid="node19" copyright="" tags="BrilhoeLuz" longitude="-59.99364170" latitude="-3.05329693" customnodeid=""/>
+    <hotspots height="20" width="180" smoothmovement="0" wordwrap="1">
+      <label background="1" width="180" wordwrap="1" border="1" textcolor="0x000000" height="20" backgroundcolor="0xffffff" textalpha="1" backgroundalpha="1" borderradius="1" bordercolor="0x000000" borderalpha="1" enabled="0"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot skinid="ht_node" url="{node18}" description="" distance="10.9226" tilt="-1.08" title="Brilho e Luz (Projetos e iluminação)" target="-169.4/3.1/119.5" id="Point01" pan="-158.05"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" delay="none" blendtime="1" zoomafteroutfov="40" blendcolor="0x000000" zoomspeed="2" zoomoutpause="1" zoomin="0" zoomfov="40" zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="140"/>
+    <animation clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
+    <control dblclickfullscreen="0" invertwheel="0" contextprojections="0" sensitivity="8" lockedwheel="0" lockedmouse="0" contextvr="1" lockedkeyboardzoom="0" hideabout="0" speedwheel="1" rubberband="0" zoomcentercursor="1" lockedkeyboard="0" invertcontrol="1" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node20">
+    <input leveltilesize="510" width="896" levelbias="0.400" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" height="896" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1">
+      <level preload="0" height="896" predecode="0" width="896"/>
+      <level preload="1" height="448" predecode="1" width="448"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="84.3523">
+      <start tilt="0" projection="4" fov="100" pan="0"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max scaletofit="1" tilt="90" fov="140" pan="360" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata datetime="05/02/2026 16:04" comment="" heading="84.3523" info="" description="Tour 360º" source="" title="Brilho e Luz (Projetos e iluminação)" author="Gus Take | Videomaker" nodeid="node20" copyright="" tags="BrilhoeLuz" longitude="-59.99356928" latitude="-3.05337996" customnodeid=""/>
+    <hotspots height="20" width="180" smoothmovement="0" wordwrap="1">
+      <label background="1" width="180" wordwrap="1" border="1" textcolor="0x000000" height="20" backgroundcolor="0xffffff" textalpha="1" backgroundalpha="1" borderradius="1" bordercolor="0x000000" borderalpha="1" enabled="0"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot skinid="ht_node" url="{node21}" description="" distance="18.1891" tilt="-0.99" title="Brilho e Luz (Projetos e iluminação)" target="-18.7/1.5/117.4" id="Point01" pan="-321.18"/>
+      <hotspot skinid="ht_node" url="{node18}" description="" distance="7.63368" tilt="-13.59" title="Brilho e Luz (Projetos e iluminação)" target="-94.8/1.1/109.0" id="Point02" pan="-356.03"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" delay="none" blendtime="1" zoomafteroutfov="40" blendcolor="0x000000" zoomspeed="2" zoomoutpause="1" zoomin="0" zoomfov="40" zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="140"/>
+    <animation clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
+    <control dblclickfullscreen="0" invertwheel="0" contextprojections="0" sensitivity="8" lockedwheel="0" lockedmouse="0" contextvr="1" lockedkeyboardzoom="0" hideabout="0" speedwheel="1" rubberband="0" zoomcentercursor="1" lockedkeyboard="0" invertcontrol="1" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node21">
+    <input leveltilesize="510" width="896" levelbias="0.400" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" height="896" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" overlap="1">
+      <level preload="0" height="896" predecode="0" width="896"/>
+      <level preload="1" height="448" predecode="1" width="448"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="375.033">
+      <start tilt="0" projection="4" fov="100" pan="0"/>
+      <flyin tilt="-90" projection="9" fov="170" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max scaletofit="1" tilt="90" fov="140" pan="360" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata datetime="05/02/2026 16:11" comment="" heading="375.033" info="" description="Tour 360º" source="" title="Brilho e Luz (Projetos e iluminação)" author="Gus Take | Videomaker" nodeid="node21" copyright="" tags="BrilhoeLuz" longitude="-59.99344322" latitude="-3.05327550" customnodeid=""/>
+    <hotspots height="20" width="180" smoothmovement="0" wordwrap="1">
+      <label background="1" width="180" wordwrap="1" border="1" textcolor="0x000000" height="20" backgroundcolor="0xffffff" textalpha="1" backgroundalpha="1" borderradius="1" bordercolor="0x000000" borderalpha="1" enabled="0"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot skinid="ht_node" url="{node20}" description="" distance="18.1891" tilt="-3.43" title="Brilho e Luz (Projetos e iluminação)" target="-81.4/2.2/117.4" id="Point01" pan="-182.83"/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" delay="none" blendtime="1" zoomafteroutfov="40" blendcolor="0x000000" zoomspeed="2" zoomoutpause="1" zoomin="0" zoomfov="40" zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="140"/>
+    <animation clipsrandom="0" syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
+    <control dblclickfullscreen="0" invertwheel="0" contextprojections="0" sensitivity="8" lockedwheel="0" lockedmouse="0" contextvr="1" lockedkeyboardzoom="0" hideabout="0" speedwheel="1" rubberband="0" zoomcentercursor="1" lockedkeyboard="0" invertcontrol="1" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <masternode>
+    <userdata title="Fora01" comment="" author="" copyright="" tags="" description=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
